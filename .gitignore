@@ -1,0 +1,28 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.log
+
+## Published output
+publish/
+
+## EF Core migrations (keep, but list build artefacts)
+# Migrations folder is NOT ignored — always commit migrations
+
+## Secrets — never commit these
+appsettings.Production.json
+firebase-service-account.json
+*.pfx
+*.pem
+.env
+
+## Rider / VS Code
+.idea/
+.vscode/
+
+## OS
+.DS_Store
+Thumbs.db
